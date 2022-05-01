@@ -9,6 +9,9 @@ Chornovil will start a fight if needed, but knowing the cost of battle, prefers 
 ### Values
 
 Take No Shit, Give No Ground
+
 Fortune Favors The Bold 
+
 Sometimes The Needs of the Many Are Heavy AF
+
 The After-Action Report Establishes The Truth
