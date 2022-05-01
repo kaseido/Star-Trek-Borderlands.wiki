@@ -5,3 +5,10 @@ As a youth, Chornovil had a head full of dreams of glory, in no small measure fr
 He's a polite, encouraging presence to those under his command, but only truly close to his XO, fellow Dominion War covert ops-team squadmate Tanith Geissler.
 
 Chornovil will start a fight if needed, but knowing the cost of battle, prefers deception and negotiation to bravado. If the fight starts, however, he will end it, decisively.
+
+### Values
+
+Take No Shit, Give No Ground
+Fortune Favors The Bold 
+Sometimes The Needs of the Many Are Heavy AF
+The After-Action Report Establishes The Truth
