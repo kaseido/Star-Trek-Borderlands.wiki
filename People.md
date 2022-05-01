@@ -6,4 +6,4 @@
 * XO: [CDR Tanith Geissler](https://github.com/kaseido/Star-Trek-Borderlands/wiki/CDR-Tanith-Geissler)
 
 ### Hazard Team
-* LT Aviv Shepard
+* [LT Aviv Shepard](https://github.com/kaseido/Star-Trek-Borderlands/wiki/LT-Aviv-Shepard)
