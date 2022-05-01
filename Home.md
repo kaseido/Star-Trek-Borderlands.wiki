@@ -4,5 +4,5 @@ People
 
 [Worldbuilding](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Worldbuilding)
 
-Homebrew
+[Homebrew](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Homebrew)
 
