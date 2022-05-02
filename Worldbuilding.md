@@ -1,5 +1,7 @@
 # [Timeline](https://docs.google.com/document/d/1LijGxaOUqEs1IysZssOAc9ULjviW33lOSBCouylnjCY/edit?usp=sharing)
 
+Mirror Universe events are in blue; RPG-specific events in red
+
 # Timeline Divergences
 
 ### The Charybdis Mission
