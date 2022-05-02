@@ -4,6 +4,12 @@ Mirror Universe events are in blue; RPG-specific events in red
 
 # Timeline Divergences
 
+### The Aftermath of Wolf 359
+
+Three prominent captains survived the battle: Picard on the _Enterprise_, Joseph Amasov on the _Endeavour_, and Kastrinna Connor on one of the two _Melbournes_ to be lost that day. 87 people, including Connor but not Picard, were partially assimilated and rescued - either due to quick medical intervention, stasis, or severe injury. They were kept in a secure ward at Starfleet Medical until a media expose brought their plight to light. Connor became an outspoken advocate for their rights as Federation citizens and Starfleet officers. Eventually many, called the "N+" for "plus nanites," to avoid any association with the enemy Borg, were placed on an experimental ship, the Nova-class USS Resistance, under Connor's command, and under strict surveillance. Having proven competent and not a security risk, the N+ were encouraged to resign or were reassigned, primarily to low-profile positions, while Connor was finally given a _Nebula_ command to replace the one she'd held for less than an hour on the day of the Borg attack five years earlier. 
+
+The common prejudice in the Federation against biological and technological enhancement, combined with the trauma of the Borg attack, led to an upsurge in hostility against the enhanced generally, with significant political ramifications. The HOME Human supremacist movement cultivated Augments and other enhanced in a substantial political movement which collapsed when the Augments split from the racists and the HOME leader was revealed as a Changeling. This hostility also complicated Federation relations with non-aligned worlds more open to enhancement than the Federation, particularly with Neo Tokyo, an early, technophiliac and capitalist, human colony which had long maintained its autonomy and neutrality. 
+
 ### The Charybdis Mission
 
 In 2371, the USS Artemisia discovered a thriving proto-Romulan civilization on a heretofore inaccessible world in Federation space. One of the vessels which left Vulcan in The Sundering crashed there, apparently establishing a settlement within caves in a mesa, until driven out by migratory predators. The monumental cliff art, illustrating themes of Vulcan history and culture, along with an intact library, were revolutionary discoveries.
@@ -23,6 +29,3 @@ Thanks to the timely intervention of Captain Sisko's security team, fatalities w
 ### Romulan Coup of 2373
 
 Upon the somewhat suspicious death of the Emperor Shiarkiek in 2373, Procounsul Neral staged a coup, driving Praetor Narviat and his wife, Defense Minister and heir presumptive to the throne Liviana Charvanek, into exile. Tal Shiar Chairman Koval was reported missing in action and presumed killed in the defense of the Praetor's compound. Neral quickly reversed the previous regime's policies of expanded relations with the Federation, in particular ending (official) Romulan participation in the Charybdis Mission, and incidentally disbanding the Imperial Reclamation Service, turning its assets over to the new head of the Tal Shiar, presumably as the price for his cooperation. 
-
-
-
