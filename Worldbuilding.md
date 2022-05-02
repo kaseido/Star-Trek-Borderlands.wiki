@@ -1,5 +1,3 @@
-# The Great Powers, 2380
-
 # Timeline Divergences
 
 ### The Charybdis Mission
@@ -22,5 +20,5 @@ Thanks to the timely intervention of Captain Sisko's security team, fatalities w
 
 Upon the somewhat suspicious death of the Emperor Shiarkiek in 2373, Procounsul Neral staged a coup, driving Praetor Narviat and his wife, Defense Minister and heir presumptive to the throne Liviana Charvanek, into exile. Tal Shiar Chairman Koval was reported missing in action and presumed killed in the defense of the Praetor's compound. Neral quickly reversed the previous regime's policies of expanded relations with the Federation, in particular ending (official) Romulan participation in the Charybdis Mission, and incidentally disbanding the Imperial Reclamation Service, turning its assets over to the new head of the Tal Shiar, presumably as the price for his cooperation. 
 
-# Key Figures
+
 
