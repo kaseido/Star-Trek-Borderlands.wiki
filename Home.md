@@ -6,3 +6,5 @@
 
 [Homebrew](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Homebrew)
 
+[Timeline](https://docs.google.com/document/d/1LijGxaOUqEs1IysZssOAc9ULjviW33lOSBCouylnjCY/edit?usp=sharing)
+
