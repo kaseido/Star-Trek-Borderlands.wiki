@@ -16,7 +16,7 @@
 * [LT(jg) Susan Suarez](https://github.com/kaseido/Star-Trek-Borderlands/wiki/LT(jg)-Susan-Suarez)
 * [LT(jg) Norox](https://github.com/kaseido/Star-Trek-Borderlands/wiki/LT(jg)-Norox)
 
-## Starfleet
+## [Federation and Starfleet](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Federation-and-Starfleet)
 
 ## Allies
 
