@@ -1,0 +1,5 @@
+Susan Suarez grew up in Vallejo, right on the outskirts of San Francisco.  Her family has had a soldier in every generation dating back to World War I, and she was expected (and proud) to follow in her family's footsteps.  She learned martial arts early, and was a quick study at the Academy with the help of her father, a retired Starfleet officer.
+
+Her last ship, the USS (GM: HOOK HERE), was destroyed in the Dominion War.  
+
+During her early career, she used a strictly unorthodox (some might say crazy) tactic, working with Lt. Norox, a Denobulan "transporter wizard", involving leaping into a transporter just as it was beginning the process so she had momentum as she appeared above a target's position, placing her into a good position for an ambush attack.  This led to her being demoted to JG for almost killing herself in a transporter accident, but it ALSO led to her being selected for Hazard Team duty on the Iron Horse, so, mixed blessings and all that.
