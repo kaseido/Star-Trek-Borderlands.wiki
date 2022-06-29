@@ -15,3 +15,9 @@
 * [LT Aviv Shepard](https://github.com/kaseido/Star-Trek-Borderlands/wiki/LT-Aviv-Shepard)
 * [LT(jg) Susan Suarez](https://github.com/kaseido/Star-Trek-Borderlands/wiki/LT(jg)-Susan-Suarez)
 * [LT(jg) Norox](https://github.com/kaseido/Star-Trek-Borderlands/wiki/LT(jg)-Norox)
+
+## Starfleet
+
+## Allies
+
+## [Adversaries](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Adversaries)
