@@ -1,0 +1,9 @@
+Cassian's was born on Delta IV, as is preferred by most Deltan mothers, as it is considered important for the development of young Deltans to be around other empathic minds. After a year of maternity leave, his mother took him along on her work studying proto-Vulcan civilizations found to  be scattered across the Alpha Quadrant. Growing up with scientists of many species, studying a passionate species, Cassian became adept at controlling his empathy and telepathy. 
+
+Again like most Deltans, Cassian returned to Delta IV while he was going through puberty (the pheromone suppressants can have negative side effects on adolescents) and for his advanced education. 
+
+After graduation, he was assigned to a listening post along the Romulan Neutral Zone (one that would be mysteriously destroyed after his posting there). 
+
+He was promoted to Lieutenant and transferred to a Starship, From there he had a successful career that involved several first contact situations.
+
+Then came the Dominion War. Cassian's skills with cutting edge sensor systems were put to use tracking Cardassian and Dominion Ships, looking for cloaked ships and cloaked Jem Hadar. He survived the destruction of 3 ships, growing increasingly confident. But in his last battle, he kept his life but lost himself. A traumatic brain injury destroyed his empathic lobe, leaving him without the sense he had always counted on when interacting with others. Feeling lost, he returned home, only to find himself cut off from the communion of his fellow Deltans. Years before, there had been a Borg invasion of Delta IV, and repelling the invasion had left Borg technology (and Cybermen, if you want to go that far) in the hands of Deltan scientists. Cassian developed a cybernetic replacement for his telepathy, but instead of communicating with organisms, it connects him to computers. Now he has come out of seclusion to put his ideas about sensors and his unique connection with machines to the test.
