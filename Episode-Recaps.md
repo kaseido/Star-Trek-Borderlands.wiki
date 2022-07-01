@@ -1,3 +1,5 @@
+* [Episode Two: Something Rich and Strange ](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Episode-Two:-Something-Rich-and-Strange)
+
 * [Episode 1: Tempting Freight, Part 2](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Episode-1:-Tempting-Freight,-Part-2)
 
 * [Episode 1: Tempting Freight, Part 1](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Episode-1:-Tempting-Freight,-Part-One)
