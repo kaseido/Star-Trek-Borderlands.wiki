@@ -1,4 +1,4 @@
-## Range Calcuation
+## Range Calcuation (ground and space)
 
 +1 Difficulty for each Range band outside optimal
 
