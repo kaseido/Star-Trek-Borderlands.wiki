@@ -3,8 +3,11 @@
 +1 Difficulty for each Range band outside optimal
 
 Contact: Touching
+
 Close: 1-5 squares between
+
 Medium: 6-11 squares between
+
 Long: 12-17 squares between 
 
 
