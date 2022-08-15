@@ -1,3 +1,5 @@
+* [Episode Three: Bottled Blondes, Part 3](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Episode-Three:-Bottled-Blondes,-Part-3)
+
 * [Episode Three: Bottled Blondes, Part 2](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Episode-Three:-Bottled-Blondes,-Part-2)
 
 * [Episode Three: Bottled Blondes, Part 1](https://github.com/kaseido/Star-Trek-Borderlands/wiki/Episode-Three:-Bottled-Blondes,-Part-1)
